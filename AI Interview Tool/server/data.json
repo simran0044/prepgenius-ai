@@ -1,0 +1,21 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "name": "Leadership prep",
+      "role": "Product Manager",
+      "focus": "Storytelling",
+      "status": "Ready",
+      "lastUpdated": "2h ago"
+    },
+    {
+      "id": 2,
+      "name": "Frontend deep dive",
+      "role": "Frontend Engineer",
+      "focus": "System design",
+      "status": "Review",
+      "lastUpdated": "Today"
+    }
+  ],
+  "theme": "light"
+}
